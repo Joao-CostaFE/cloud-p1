@@ -15,6 +15,10 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    // versao e nome do contentor que aparecem na pagina (requisito 8).
+    'version' => 'v1.0',
+    'container' => env('APP_CONTAINER_NAME', 'app'),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment
